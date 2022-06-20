@@ -1,9 +1,9 @@
 # Welcome to the babex wiki!
 
 ## Introduction to the Babex system
-The name is a recursive acronym for the babex (pronounced Bay-Beks) system, feel free to end the recursion by accepting the alternative name Baby Experiment system.
+The name is a recursive acronym for the babex system (pronounced as: Bay-Beks), feel free to end the recursion by accepting the alternative name Baby Experiment system.
 
-In the UiL OTS laboratories we use to invite young infants to studies in which we examine infants reaction to exposure to linguistic stimuli. Children are gifted to acquire languages of any kind spoken in the world. The ability to understand speech grows as they grow older. On the other hand, when humans mature, they lose some of the abilities to learn to speak a language natively, and their minds are getting accustomed to one specific language. This results in the fact we would like to study children in an experiment at a very specific age.
+In the UiL OTS laboratories we use to invite young infants to studies in which we examine infants reaction to exposure to linguistic stimuli. Children are gifted to acquire languages of any kind spoken in the world. The ability to understand speech grows as they grow older. On the other hand, when humans mature, they lose some of the abilities to learn to acquire a language natively, and their minds are getting accustomed to one specific language. This results in the fact we would like to study children in an experiment at a very specific age.
 
 ## People involved in a baby experiment
 The main participant in a baby language experiment is **the infant**, who typically comes along with her/his parents. For some (longitudinal) experiments the infant is invited multiple times for one specific experiment/or a related experiment. **The experimenters** who run the experiment, and help scheduling the experimental session. Finally, a bit unrelated to an experiment are system **administrators** that maintain the infrastructure of the lab and websites.
